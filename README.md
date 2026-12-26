@@ -1,22 +1,24 @@
 # Shrimp Twice: Shell Broth, Head Oil
 
-[![make.fun · u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
-[![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/junod1908/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
-[![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/junod1908/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
 
 > Simmer 300g shrimp shells in 1L water 12 min, strain; add 1 tbsp shoyu tare to 350ml broth; cook 120g thin noodles 2 min; top shrimp, scallion, 6-min egg; drizzle oil from shrimp heads fried crisp.
 
-One shrimp, used twice: the shells build the broth in twelve minutes, and the heads, fried crisp, give the finishing oil — the bowl tastes of shrimp before the first noodle and after the last.
+One shrimp, used twice: the shells become the broth, and the heads are
+fried crisp to make the finishing oil. Nothing flavourful is wasted — the
+broth carries the deep shellfish base, while the head oil adds a concentrated,
+toasty aroma on top of the bowl. Per bowl: 350ml broth, 1 tbsp shoyu tare,
+and 120g thin noodles, finished with shrimp, scallion, and a 6-minute egg.
 
 ## Run
 
 ```bash
 python3 main.py
-cat /output/entry.txt
 ```
 
-`main.py` writes the line (197 characters, within the 1-200 character gate) to `/output/entry.txt`.
+This writes the one-line recipe (197 characters, no trailing newline) to
+`/output/entry.txt`.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT
