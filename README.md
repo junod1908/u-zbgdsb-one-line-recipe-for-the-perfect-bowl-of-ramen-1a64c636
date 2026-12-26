@@ -1,6 +1,6 @@
 # Shrimp Twice: Shell Broth, Head Oil
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
+[![make.fun](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
 
 > Simmer 300g shrimp shells in 1L water 12 min, strain; add 1 tbsp shoyu tare to 350ml broth; cook 120g thin noodles 2 min; top shrimp, scallion, 6-min egg; drizzle oil from shrimp heads fried crisp.
 

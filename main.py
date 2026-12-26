@@ -10,7 +10,7 @@ LINE = (
 
 
 def main() -> None:
-    # Gate: exactly one line, 1..200 characters, no trailing newline.
+    # Gate: one line only, 1..200 characters, no trailing newline.
     assert 1 <= len(LINE) <= 200
     assert "\n" not in LINE and "\r" not in LINE
     os.makedirs("/output", exist_ok=True)
