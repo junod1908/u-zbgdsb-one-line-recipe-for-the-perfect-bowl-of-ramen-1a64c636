@@ -2,11 +2,7 @@
 
 import os
 
-LINE = (
-    "Simmer 300g shrimp shells in 1L water 12 min, strain; add 1 tbsp "
-    "shoyu tare to 350ml broth; cook 120g thin noodles 2 min; top shrimp, "
-    "scallion, 6-min egg; drizzle oil from shrimp heads fried crisp."
-)
+LINE = 'Fry shrimp heads in 2 tbsp oil, strain; simmer shells, lemongrass in 1L water 12 min; season 350ml fish sauce, sugar, lime; noodles 120g, 2 min; shrimp, herbs, 6-min egg, head oil.'
 
 
 def main() -> None:
